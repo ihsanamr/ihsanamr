@@ -19,6 +19,7 @@
 - Front-End Developer Intern at Suitmedia, building and developing applications using Nuxt.
 - Version control with Git, UI/UX prototyping in Figma, and web design with Tailwind CSS.
 - Strengthening core programming fundamentals and building modern, responsive web applications.
+- Personal website & portfolio: [ihsanamri.my.id](https://ihsanamri.my.id).
 
 ---
 
@@ -30,4 +31,4 @@
 
 ### Connect with me
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ihsanamr_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihsan-amri-muyassar/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihsanamrimuyassar@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ihsanamri.my.id-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ihsanamri.my.id) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ihsanamr_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihsan-amri-muyassar/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihsanamrimuyassar@gmail.com)
